@@ -1,6 +1,6 @@
 # Toronto-and-Region-Conservation-Authority-TRCA-Engineering-Drawings-for-Retaining-Wall-Replacement
 Toronto and Region Conservation Authority (TRCA) Engineering Drawings for Retaining Wall Replacement
-
+ 
 I need professional engineering drawings detailing cross sections and a supporting engineering letter for a like-for-like replacement of an existing natural stone retaining wall. This is required for a Toronto and Region Conservation Authority (TRCA) application. I have already initiated communications with TRCA and they have detailed their requirements to complete application.
 
 The L shaped wall is currently leaning, and failing, and is located along the north side (approx 70 ft and terraced for apprx 25 ft) property line with a neighbour and the west side (approx 21 ft) adjacent to TRCA land. Height of existing wall does not exceed 1metre. Landscape contractor in place and product to be used for replacement is Siena Stone by Risi stone/Unilock
