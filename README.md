@@ -14,10 +14,6 @@
   <img alt="Safety" src="https://img.shields.io/badge/For%20construction%20use-NO-red">
 </p>
 
-> **Critical engineering limitation**
->
-> RETAIN-LAB is an educational software prototype. It is **not** a retaining-wall design tool, professional engineering opinion, sealed drawing package, geotechnical report, building-permit submission, TRCA permit submission, or construction instruction. It does not establish that a wall is safe, stable, code-compliant, or suitable for a particular site. Its numerical outputs are restricted arithmetic screens under deliberately simplified assumptions. A licensed professional engineer with appropriate experience must independently investigate, design, review, and take responsibility for any real project.
-
 ---
 
 ## Document map — 20 technical chapters
